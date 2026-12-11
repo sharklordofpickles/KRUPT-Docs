@@ -1,0 +1,6 @@
+:root { --sl-color-accent-low:#242c39; --sl-color-accent:#a0b7d8; --sl-color-accent-high:#e1eaf8; --sl-content-width:48rem; }
+:root[data-theme='light'] { --sl-color-accent-low:#e5ebf4; --sl-color-accent:#405b83; --sl-color-accent-high:#22344e; }
+.hero h1 {letter-spacing:-.055em;line-height:1.05}
+.hero .tagline {max-width:42rem}
+.card {border-radius:.65rem}
+.site-title {letter-spacing:.12em;font-weight:800}
